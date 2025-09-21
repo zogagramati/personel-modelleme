@@ -1,0 +1,12 @@
+person:
+  id: 480
+  name: "Deniz Yazici"
+  age: 36
+  department: "Yazılım Kalite Güvence"
+  address:
+    street: "Altay sok 11"
+    city: "İstanbul"
+    state: "TR"
+    zipcode: "34750"
+  email: "deniz.yazici@example.com"
+  is_active: true
